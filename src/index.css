@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+
+  --color-navy: #0b1220;
+  --color-paper: #f8fafc;
+  --color-ink: #0f172a;
+  --color-electric: #3b82f6;
+  --color-skyblue: #60a5fa;
+  --color-muted: #94a3b8;
+  --color-surface: #111a2e;
+}
+
+@layer base {
+  body {
+    @apply bg-paper text-ink transition-colors duration-300 dark:bg-navy dark:text-paper;
+  }
+}
